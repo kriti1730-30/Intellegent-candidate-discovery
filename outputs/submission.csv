@@ -1,0 +1,101 @@
+candidate_id,rank,score,reasoning
+CAND_0000031,1,1.0,Recommendation Systems Engineer with 6.0 years of experience; owns embedding-based retrieval; owns evaluation frameworks; mild bonus on GitHub.
+CAND_0002025,2,1.0,Senior AI Engineer with 5.9 years of experience; mentions embedding-based retrieval; mentions evaluation frameworks; strong bonus on GitHub.
+CAND_0005260,3,1.0,Senior NLP Engineer with 5.2 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search.
+CAND_0006557,4,1.0,NLP Engineer with 7.9 years of experience; owns embedding-based retrieval; owns evaluation frameworks; notice period flagged (long (>90 days) — flag for recruiter).
+CAND_0007412,5,1.0,Applied ML Engineer with 7.4 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; mild bonus on GitHub; notice period flagged (long (>90 days) — flag for recruiter).
+CAND_0007460,6,1.0,AI Engineer with 4.7 years of experience; owns evaluation frameworks; owns shipped ranking systems; moderate bonus on GitHub; notice period flagged (long (>90 days) — flag for recruiter).
+CAND_0008425,7,1.0,Senior NLP Engineer with 7.8 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; moderate bonus on GitHub.
+CAND_0011162,8,1.0,Recommendation Systems Engineer with 5.8 years of experience; owns embedding-based retrieval; owns evaluation frameworks; mild bonus on GitHub.
+CAND_0011687,9,1.0,Senior NLP Engineer with 7.8 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; strong bonus on GitHub.
+CAND_0012957,10,1.0,Search Engineer with 4.9 years of experience; owns embedding-based retrieval; owns evaluation frameworks; moderate bonus on GitHub; notice period flagged (long (>90 days) — flag for recruiter).
+CAND_0014440,11,1.0,Recommendation Systems Engineer with 6.4 years of experience; owns embedding-based retrieval; owns evaluation frameworks; strong bonus on GitHub.
+CAND_0017960,12,1.0,Recommendation Systems Engineer with 7.7 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; strong bonus on GitHub.
+CAND_0018499,13,1.0,Senior Machine Learning Engineer with 7.2 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; strong bonus on GitHub.
+CAND_0018549,14,1.0,Recommendation Systems Engineer with 6.8 years of experience; owns embedding-based retrieval; owns evaluation frameworks; moderate bonus on GitHub.
+CAND_0018722,15,1.0,Recommendation Systems Engineer with 6.6 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; strong bonus on GitHub.
+CAND_0020708,16,1.0,Search Engineer with 4.2 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; strong bonus on GitHub.
+CAND_0024466,17,1.0,Search Engineer with 5.2 years of experience; owns embedding-based retrieval; owns evaluation frameworks; notice period flagged (long (>90 days) — flag for recruiter).
+CAND_0028793,18,1.0,Search Engineer with 7.2 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; strong bonus on GitHub; some title-progression volatility noted; notice period flagged (long (>90 days) — flag for recruiter).
+CAND_0030827,19,1.0,Senior Data Scientist with 5.4 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; moderate bonus on GitHub; notice period flagged (long (>90 days) — flag for recruiter).
+CAND_0036863,20,1.0,Senior Data Scientist with 4.3 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search.
+CAND_0040887,21,1.0,Machine Learning Engineer with 4.7 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; mild bonus on GitHub.
+CAND_0041610,22,1.0,Recommendation Systems Engineer with 6.7 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; moderate bonus on GitHub.
+CAND_0041669,23,1.0,Recommendation Systems Engineer with 8.0 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; strong bonus on GitHub.
+CAND_0042029,24,1.0,Senior Data Scientist with 6.5 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; strong bonus on GitHub.
+CAND_0042100,25,1.0,Machine Learning Engineer with 7.3 years of experience; owns evaluation frameworks; owns shipped ranking systems; moderate bonus on GitHub.
+CAND_0042506,26,1.0,Search Engineer with 4.2 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; moderate bonus on GitHub.
+CAND_0043381,27,1.0,AI Research Engineer with 3.6 years of experience; owns shipped ranking systems; strong bonus on GitHub.
+CAND_0044222,28,1.0,AI Engineer with 7.7 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; mild bonus on GitHub.
+CAND_0044855,29,1.0,Senior Data Scientist with 6.6 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; moderate bonus on GitHub.
+CAND_0044883,30,1.0,AI Engineer with 6.3 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; strong bonus on GitHub.
+CAND_0046064,31,1.0,Senior NLP Engineer with 8.9 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; moderate bonus on GitHub.
+CAND_0046525,32,1.0,Senior Machine Learning Engineer with 6.1 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; mild bonus on GitHub.
+CAND_0047721,33,1.0,Senior Data Scientist with 7.0 years of experience; owns embedding-based retrieval; owns evaluation frameworks; strong bonus on GitHub.
+CAND_0049538,34,1.0,Applied ML Engineer with 5.8 years of experience; owns embedding-based retrieval; owns shipped ranking systems; strong bonus on GitHub.
+CAND_0050454,35,1.0,AI Engineer with 6.8 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search.
+CAND_0050876,36,1.0,Applied ML Engineer with 6.0 years of experience; owns embedding-based retrieval; owns evaluation frameworks; strong bonus on GitHub.
+CAND_0051292,37,1.0,Applied ML Engineer with 5.2 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; moderate bonus on GitHub.
+CAND_0051615,38,1.0,Search Engineer with 4.6 years of experience; owns shipped ranking systems; strong bonus on GitHub.
+CAND_0052335,39,1.0,Applied ML Engineer with 6.4 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; mild bonus on GitHub.
+CAND_0052682,40,1.0,NLP Engineer with 6.6 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; strong bonus on GitHub.
+CAND_0053591,41,1.0,AI Engineer with 5.3 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; strong bonus on GitHub.
+CAND_0054123,42,1.0,Applied ML Engineer with 4.7 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; strong bonus on GitHub.
+CAND_0054394,43,1.0,Recommendation Systems Engineer with 4.1 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; mild bonus on GitHub.
+CAND_0055905,44,1.0,Senior Machine Learning Engineer with 8.1 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search.
+CAND_0057563,45,1.0,NLP Engineer with 6.8 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; mild bonus on GitHub.
+CAND_0061265,46,1.0,Recommendation Systems Engineer with 6.6 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; strong bonus on GitHub; notice period flagged (long (>90 days) — flag for recruiter).
+CAND_0061339,47,1.0,Search Engineer with 4.2 years of experience; owns embedding-based retrieval; owns evaluation frameworks; strong bonus on GitHub; some title-progression volatility noted.
+CAND_0061655,48,1.0,Machine Learning Engineer with 4.6 years of experience; owns embedding-based retrieval; owns evaluation frameworks; moderate bonus on GitHub.
+CAND_0062247,49,1.0,AI Engineer with 7.3 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; moderate bonus on GitHub.
+CAND_0064326,50,1.0,Search Engineer with 7.6 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; moderate bonus on GitHub.
+CAND_0065195,51,1.0,Search Engineer with 5.1 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; strong bonus on GitHub.
+CAND_0066999,52,1.0,Recommendation Systems Engineer with 5.9 years of experience; owns evaluation frameworks; owns shipped ranking systems; strong bonus on GitHub.
+CAND_0068811,53,1.0,Applied ML Engineer with 8.0 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; mild bonus on GitHub.
+CAND_0069905,54,1.0,Applied ML Engineer with 6.6 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; moderate bonus on GitHub.
+CAND_0070398,55,1.0,Machine Learning Engineer with 7.2 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; moderate bonus on GitHub; notice period flagged (long (>90 days) — flag for recruiter).
+CAND_0071974,56,1.0,Senior AI Engineer with 7.8 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; strong bonus on GitHub.
+CAND_0074225,57,1.0,Machine Learning Engineer with 4.3 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; moderate bonus on GitHub; notice period flagged (long (>90 days) — flag for recruiter).
+CAND_0075249,58,1.0,Applied ML Engineer with 6.2 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; mild bonus on GitHub.
+CAND_0075574,59,1.0,Machine Learning Engineer with 5.7 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; mild bonus on GitHub.
+CAND_0076163,60,1.0,NLP Engineer with 6.9 years of experience; owns evaluation frameworks; owns shipped ranking systems; strong bonus on GitHub.
+CAND_0076904,61,1.0,Senior Data Scientist with 4.2 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search.
+CAND_0077285,62,1.0,Recommendation Systems Engineer with 5.5 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; strong bonus on GitHub.
+CAND_0077337,63,1.0,Staff Machine Learning Engineer with 7.0 years of experience; owns embedding-based retrieval; owns evaluation frameworks; moderate bonus on GitHub; some title-progression volatility noted.
+CAND_0078002,64,1.0,Machine Learning Engineer with 6.3 years of experience; owns embedding-based retrieval; owns evaluation frameworks; moderate bonus on GitHub.
+CAND_0078042,65,1.0,Applied ML Engineer with 4.7 years of experience; owns evaluation frameworks; owns shipped ranking systems; strong bonus on GitHub.
+CAND_0079064,66,1.0,Senior Data Scientist with 5.2 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; mild bonus on GitHub; notice period flagged (long (>90 days) — flag for recruiter).
+CAND_0079387,67,1.0,AI Engineer with 6.9 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; moderate bonus on GitHub.
+CAND_0081686,68,1.0,Search Engineer with 6.0 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; moderate bonus on GitHub.
+CAND_0081846,69,1.0,Lead AI Engineer with 6.7 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; mild bonus on GitHub.
+CAND_0084819,70,1.0,Search Engineer with 4.5 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; moderate bonus on GitHub; notice period flagged (long (>90 days) — flag for recruiter).
+CAND_0086022,71,1.0,Senior Applied Scientist with 5.3 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; strong bonus on GitHub.
+CAND_0088025,72,1.0,Staff Machine Learning Engineer with 8.6 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; strong bonus on GitHub; some title-progression volatility noted.
+CAND_0093912,73,1.0,Senior Data Scientist with 5.3 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; strong bonus on GitHub.
+CAND_0096142,74,1.0,Applied ML Engineer with 5.0 years of experience; owns embedding-based retrieval; owns evaluation frameworks; strong bonus on GitHub; notice period flagged (long (>90 days) — flag for recruiter).
+CAND_0098846,75,1.0,AI Engineer with 7.6 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; strong bonus on GitHub.
+CAND_0099806,76,1.0,AI Engineer with 4.6 years of experience; owns embedding-based retrieval; owns evaluation frameworks; strong bonus on GitHub.
+CAND_0075439,77,0.9983,Machine Learning Engineer with 4.3 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; moderate bonus on GitHub.
+CAND_0020877,78,0.9967,Applied ML Engineer with 5.1 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; strong bonus on GitHub.
+CAND_0096172,79,0.9908,NLP Engineer with 5.2 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; moderate bonus on GitHub.
+CAND_0043228,80,0.984,Applied ML Engineer with 6.8 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; moderate bonus on GitHub.
+CAND_0039383,81,0.9823,Applied ML Engineer with 7.1 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; strong bonus on GitHub.
+CAND_0005649,82,0.9814,Senior Data Scientist with 7.4 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; strong bonus on GitHub; some title-progression volatility noted.
+CAND_0057701,83,0.9812,Recommendation Systems Engineer with 4.1 years of experience; owns embedding-based retrieval; mentions vector DB / hybrid search; moderate bonus on GitHub; notice period flagged (long (>90 days) — flag for recruiter).
+CAND_0031593,84,0.9779,Search Engineer with 7.8 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; mild bonus on GitHub.
+CAND_0051630,85,0.9768,Machine Learning Engineer with 6.0 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; moderate bonus on GitHub.
+CAND_0052328,86,0.9641,Recommendation Systems Engineer with 6.5 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; strong bonus on GitHub.
+CAND_0080534,87,0.9599,ML Engineer with 3.8 years of experience; mentions shipped ranking systems; strong bonus on GitHub.
+CAND_0010685,88,0.952,NLP Engineer with 6.7 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search.
+CAND_0083307,89,0.9508,Search Engineer with 7.8 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; moderate bonus on GitHub; notice period flagged (long (>90 days) — flag for recruiter).
+CAND_0070202,90,0.9438,Machine Learning Engineer with 5.1 years of experience; owns embedding-based retrieval; owns evaluation frameworks.
+CAND_0016163,91,0.9416,Applied ML Engineer with 6.7 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; strong bonus on GitHub; notice period flagged (long (>90 days) — flag for recruiter).
+CAND_0037566,92,0.9392,Machine Learning Engineer with 6.9 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; strong bonus on GitHub.
+CAND_0032515,93,0.9383,Machine Learning Engineer with 5.1 years of experience; owns evaluation frameworks; owns shipped ranking systems; moderate bonus on GitHub.
+CAND_0010603,94,0.9361,ML Engineer with 5.3 years of experience; owns shipped ranking systems; strong bonus on GitHub.
+CAND_0041568,95,0.936,Search Engineer with 5.2 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; some title-progression volatility noted.
+CAND_0079284,96,0.93,Machine Learning Engineer with 4.9 years of experience; owns embedding-based retrieval; owns evaluation frameworks.
+CAND_0086151,97,0.93,Recommendation Systems Engineer with 7.7 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; moderate bonus on GitHub; notice period flagged (long (>90 days) — flag for recruiter).
+CAND_0081852,98,0.9283,Senior Data Scientist with 5.9 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search; strong bonus on GitHub.
+CAND_0066376,99,0.9257,Applied ML Engineer with 5.7 years of experience; owns embedding-based retrieval; owns vector DB / hybrid search.
+CAND_0024620,100,0.9249,AI Engineer with 5.9 years of experience; owns embedding-based retrieval; owns shipped ranking systems; mild bonus on GitHub.

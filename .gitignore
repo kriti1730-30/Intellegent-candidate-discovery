@@ -1,2 +1,11 @@
 \[PUB\] India_runs_data_and_ai_challenge/
 .venv/
+# intermediate pipeline pickles from the notebooks (hundreds of MB)
+assets/
+# downloaded model weights (python src/pipeline/build_model_cache.py)
+model_cache/
+outputs/sample_details/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.gradio/

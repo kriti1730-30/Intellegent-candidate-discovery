@@ -642,3 +642,99 @@ TECH_ML_ROLE_PATTERNS = {
 }
 # Everything else in HARD_PASS_ROLE_PATTERNS is "tech_general" by
 # subtraction (computed in gate1_filter.py rather than duplicated here).
+# ─────────────────────────────────────────────────────────────────
+#  BONUS / PENALTY LAYER VOCABULARY  (bonus_penalty_layer.py)
+#
+#  ADDED WHEN PACKAGING THE PIPELINE (Dec 2026). bonus_penalty_layer.ipynb
+#  imported these nine names, but they were never defined in this file,
+#  so that layer could not run. The patterns below implement exactly what
+#  the layer's own docstring specifies (LoRA/QLoRA/PEFT fine-tuning,
+#  learning-to-rank, distributed systems / inference at scale, HR-tech or
+#  recruiting-tech exposure, open source; CV/speech/robotics without any
+#  NLP/IR signal; title seniority for the <18-month title-chasing check).
+#  Treat them like the layer's bonus/penalty magnitudes: tunable.
+# ─────────────────────────────────────────────────────────────────
+LORA_QLORA_PEFT_PATTERNS = [
+    r"\bq?lora\b",
+    r"\bpeft\b",
+    r"parameter[\s-]efficient\s+fine[\s-]?tun",
+    r"\badapters?\s+(?:layers?|tuning)\b",
+    r"fine[\s-]?tun\w*\s+(?:\w+\s+){0,4}(?:llama|mistral|llms?|gpt|bert|t5|qwen)\b",
+]
+
+LEARNING_TO_RANK_PATTERNS = [
+    r"learning[\s-]to[\s-]rank",
+    r"\bltr\b",
+    r"lambda\s?mart",
+    r"lambda\s?rank",
+    r"xgb\s?ranker|lgbm\s?ranker|rank:(?:pairwise|ndcg|map)",
+    r"pairwise\s+(?:ranking|loss)|listwise",
+    r"neural\s+(?:ltr|ranker|ranking\s+model)",
+]
+
+DISTRIBUTED_SCALE_PATTERNS = [
+    r"distributed\s+(?:training|systems?|inference|computing)",
+    r"inference\s+at\s+scale",
+    r"\b(?:spark|ray|dask|horovod|kubernetes|k8s)\b",
+    r"\d[\d,.]*\s?(?:k|m|million|billion)?\+?\s+(?:qps|queries\s+per\s+second|requests\s+per\s+second)",
+    r"(?:millions|billions)\s+of\s+(?:users|requests|queries|documents|items)",
+    r"sharded|horizontal(?:ly)?\s+scal",
+]
+
+HR_RECRUITING_TECH_PATTERNS = [
+    r"\b(?:hr|recruit(?:ing|ment)?|talent|hiring)[\s-]?(?:tech|platform|marketplace|product|software)",
+    r"applicant\s+tracking",
+    r"\bats\b",
+    r"job\s+(?:matching|recommendations?|search|marketplace)",
+    r"candidate\s+(?:matching|ranking|search|sourcing|discovery)",
+    r"resume\s+(?:parsing|matching|screening)",
+]
+
+OPEN_SOURCE_PATTERNS = [
+    r"open[\s-]source",
+    r"\bmaintainer\b",
+    r"contribut\w*\s+(?:\w+\s+){0,3}(?:to\s+)?(?:pytorch|tensorflow|scikit[\s-]?learn|hugging\s?face|transformers|langchain|faiss|lucene|elasticsearch|vespa)",
+    r"pull\s+requests?\s+(?:merged|to)",
+]
+
+CV_SPEECH_ROBOTICS_PATTERNS = [
+    r"computer\s+vision",
+    r"image\s+(?:classification|segmentation|recognition|generation)",
+    r"object\s+detection",
+    r"\b(?:yolo|opencv)\b",
+    r"\bspeech\b",
+    r"\basr\b|\btts\b",
+    r"robotics?",
+    r"\bslam\b",
+    r"autonomous\s+(?:driving|vehicles?|navigation)",
+    r"lidar",
+]
+
+NLP_IR_PRESENCE_PATTERNS = [
+    r"\bnlp\b",
+    r"natural\s+language",
+    r"information\s+retrieval",
+    r"\bretriev\w*",
+    r"\branking\b|\brankers?\b",
+    r"\bsearch\b",
+    r"recommend\w*",
+    r"embeddings?",
+    r"\bllms?\b|language\s+models?",
+    r"semantic",
+    r"\brag\b",
+]
+
+# Seniority rank of a title token; _title_seniority_rank() returns 2
+# (implicit mid-level) when no token below is present.
+TITLE_SENIORITY_RANK = {
+    "intern": 0, "trainee": 0, "apprentice": 0,
+    "junior": 1, "jr": 1, "associate": 1, "graduate": 1,
+    "senior": 3, "sr": 3,
+    "lead": 4, "staff": 4,
+    "principal": 5, "architect": 5,
+    "head": 6, "director": 6,
+    "vp": 7, "chief": 8, "cto": 8,
+}
+
+# Title chasing: a role shorter than this followed by a more senior title.
+TITLE_CHASING_MAX_DURATION_MONTHS = 18
